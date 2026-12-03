@@ -1,0 +1,88 @@
+{
+  "entry_points": [
+    "rotation_correction.src.train_rotation_residual",
+    "rotation_correction.src.evaluate_rotation_residual",
+    "rotation_correction.src.analysis.aflw2000_pcrcali_rf_nested_oof_v1",
+    "rotation_correction.src.analysis.hpe_aware_tta_reliability_v1",
+    "rotation_correction.src.analysis.tta_feature_ablation_442",
+    "rotation_correction.src.analysis.export_sourcewise_tta_rotations"
+  ],
+  "files": [
+    {
+      "path": "ViT_model.py",
+      "sha256": "4a9489095966139db24ca4af3fc8562ee4f43746658a33664f5b10b116592054"
+    },
+    {
+      "path": "model.py",
+      "sha256": "0cc101671ec5fbaa530dd0dae9cd7ec1c2fe5208f45026ab85f68363d23ba99c"
+    },
+    {
+      "path": "rotation_correction/src/analysis/aflw2000_pcrcali_rf_nested_oof_v1.py",
+      "sha256": "0a24d362384700e98f70599fa552561fce37968560e953c6c50c78de44084cca"
+    },
+    {
+      "path": "rotation_correction/src/analysis/experiment_settings.py",
+      "sha256": "f1b19440647cee4dd0917235a3f17a0f491f03f12f6e4d226bfe9226f315173d"
+    },
+    {
+      "path": "rotation_correction/src/analysis/export_sourcewise_tta_rotations.py",
+      "sha256": "8fd85d4c4842f8d61bace37b2d908f76dcada0648a02666d5f17da109f757387"
+    },
+    {
+      "path": "rotation_correction/src/analysis/hpe_aware_tta_reliability_v1.py",
+      "sha256": "2d69f74e3a8299c1eba1b8615f4849286ce3754ff2e57fe5e0f2dcff5d8838c3"
+    },
+    {
+      "path": "rotation_correction/src/analysis/negative_correction_risk_alpha_policy_v1.py",
+      "sha256": "50af5a987ce86313a786f28e3c09f6994d37d55272c19a157e88026b8f6b183d"
+    },
+    {
+      "path": "rotation_correction/src/analysis/negative_correction_risk_classifier_v1.py",
+      "sha256": "d83193ac9d2243cd63fa265bf14952d42feeb3c88eb6afdd6bbbd8e3a9efabad"
+    },
+    {
+      "path": "rotation_correction/src/analysis/negative_correction_risk_soft_scaling_v1.py",
+      "sha256": "fb645772ac242b7a596548b70f741a44145888e234d76d741a93a07788a4cd19"
+    },
+    {
+      "path": "rotation_correction/src/analysis/neighbor_feature_space_calibratability_v1.py",
+      "sha256": "6aa29e4910bc97908f75b9f4f47140aa715c35fe02f1619d681d064f4632d386"
+    },
+    {
+      "path": "rotation_correction/src/analysis/tta_drift_consistency_analysis.py",
+      "sha256": "33ae32e63fe990bb80a1235c693f2c1f36206a5096f663f95e33b19ec3f5091f"
+    },
+    {
+      "path": "rotation_correction/src/analysis/tta_feature_ablation_442.py",
+      "sha256": "04f9cdc6a0154505416f322b58b8a42949088b74a64b45fccd9683b9978a8a96"
+    },
+    {
+      "path": "rotation_correction/src/data_utils.py",
+      "sha256": "528251d4b02fa852ba3c97a73449d5d7620205460d83a7143a6e5bb4ba76f6b7"
+    },
+    {
+      "path": "rotation_correction/src/evaluate_rotation_residual.py",
+      "sha256": "d67012444c2e810dc5c4aefd77809cfe39fad880841a6d18b902c1bf8b265000"
+    },
+    {
+      "path": "rotation_correction/src/metrics.py",
+      "sha256": "d3055f0053a11b0ebfc7bbf1f4b6300b66a13ceae868b2f5307e199fef5ad91c"
+    },
+    {
+      "path": "rotation_correction/src/models.py",
+      "sha256": "1179cca9d4ae43f38c487c463da9e907ff39d7a0403353ea98a7237bf93c7c7e"
+    },
+    {
+      "path": "rotation_correction/src/so3.py",
+      "sha256": "24ea9686ba9db7cc59f8858378396cd249b2664add75a5dc717279e8305ad820"
+    },
+    {
+      "path": "rotation_correction/src/train_rotation_residual.py",
+      "sha256": "c0214c48a0999e3df99603d3601f07c66d31b5acff54e039a8bdbbe432b939d7"
+    },
+    {
+      "path": "utils.py",
+      "sha256": "6d52a15b8c904bf214880a66cdf29f3b6ee54e7f68d6c7aff3b5df4d8ad36929"
+    }
+  ]
+}
