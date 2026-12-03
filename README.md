@@ -71,20 +71,11 @@ checkpoint locations before launching the full pipeline. Backbone inference
 also requires the original TokenHPE/6DRepNet code and pretrained weights;
 they are not bundled in this calibration source snapshot.
 
-## Version status
+## Implementation and Version Information
 
-Two experiment variants exist in the source:
+The final framework consists of two components:
 
-* The inspected qualitative figures use
-  `pose_pcr_mixed_crop_scale_box_shift_compact_phi`.
-* The later formal feature ablation allows appearance, crop/scale, and box shift
-  features while excluding mixed aggregates and raw rotation.
+- **PCR-Cali:** A pose-conditioned residual calibration module that uses 12-dimensional pose features, including normalized angles, trigonometric terms, and pairwise interactions, to learn rotation corrections on SO(3).
+- **Full Gate:** A reliability-aware correction-strength modulation mechanism that combines predicted pose features, PCR-Cali corrections, and an 11-dimensional TTA descriptor. The TTA descriptor contains three stability statistics and eight directional features extracted from four fixed augmented views. A random forest regressor predicts sample-wise correction strengths, with out-of-fold (OOF) predictions used during training.
 
-Final publication variant selection is pending author confirmation. Do not
-interpret these two configurations as identical. This package retains both
-entry points so the selected version can be traced without silently changing
-the experiment.
-
-`source_manifest.json` lists original source files and SHA-256 hashes. Copied
-modules retain legacy ablation branches where needed for checkpoint/API
-compatibility. The upstream MIT license is preserved in `LICENSE`.
+The repository retains additional experimental and ablation scripts for reference. The configurations and procedures used to reproduce the reported results should follow the final experimental settings described in the paper.
