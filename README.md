@@ -77,5 +77,3 @@ The final framework consists of two components:
 
 - **PCR-Cali:** A pose-conditioned residual calibration module that uses 12-dimensional pose features, including normalized angles, trigonometric terms, and pairwise interactions, to learn rotation corrections on SO(3).
 - **Full Gate:** A reliability-aware correction-strength modulation mechanism that combines predicted pose features, PCR-Cali corrections, and an 11-dimensional TTA descriptor. The TTA descriptor contains three stability statistics and eight directional features extracted from four fixed augmented views. A random forest regressor predicts sample-wise correction strengths, with out-of-fold (OOF) predictions used during training.
-
-The repository retains additional experimental and ablation scripts for reference. The configurations and procedures used to reproduce the reported results should follow the final experimental settings described in the paper.
