@@ -1,4 +1,4 @@
-# PCR-Cali and TTA Reliability
+# Reliability-Aware Pose-Conditioned Residual Calibration for Head Pose Estimation
 
 Core experiment source for post-hoc head-pose calibration on frozen TokenHPE
 and 6DRepNet predictions. This source snapshot preserves the original module
